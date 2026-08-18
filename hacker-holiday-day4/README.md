@@ -1,10 +1,10 @@
 # Hacker Holiday, Day 4: Byte Lotus Hotel
 
-**Platform:** TryHackMe
-**Category:** Forensics / Network Forensics / Cryptography
-**Difficulty:** Easy
-**Points:** 60
-**Tools:** Wireshark, CyberChef
+- **Platform:** TryHackMe
+- **Category:** Forensics / Network Forensics / Cryptography
+- **Difficulty:** Easy
+- **Points:** 60
+- **Tools:** Wireshark, CyberChef
 
 ## Scenario
 
